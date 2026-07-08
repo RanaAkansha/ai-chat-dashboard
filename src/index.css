@@ -1,0 +1,41 @@
+/* index.css */
+/* Import the Inter font from Google Fonts for clean typography */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* Tailwind's three layers: base (defaults), components (reusable), utilities (helpers) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base layer: set up global styles that apply to the whole page */
+@layer base {
+  /* Apply smooth transitions to the html element so dark/light mode change is animated */
+  html {
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  body {
+    @apply font-sans antialiased bg-[#FAFAFA] text-[#111827];
+  }
+
+  /* Dark mode body styles — applied when "dark" class is on <html> */
+  .dark body {
+    @apply bg-[#09090B] text-[#F4F4F5];
+  }
+}
+
+/* Custom scrollbar styles so the sidebar and table scroll areas look clean */
+@layer utilities {
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 dark:bg-zinc-600 rounded-full;
+  }
+}

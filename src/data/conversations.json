@@ -1,0 +1,140 @@
+{
+  "conversations": [
+    {
+      "id": "CONV-0041",
+      "user": "Akansha Sharma",
+      "model": "GPT-4",
+      "tokensUsed": 2847,
+      "status": "Completed",
+      "time": "2 min ago"
+    },
+    {
+      "id": "CONV-0040",
+      "user": "Rahul Mehta",
+      "model": "Claude",
+      "tokensUsed": 1423,
+      "status": "Processing",
+      "time": "5 min ago"
+    },
+    {
+      "id": "CONV-0039",
+      "user": "Priya Kapoor",
+      "model": "Gemini",
+      "tokensUsed": 983,
+      "status": "Completed",
+      "time": "12 min ago"
+    },
+    {
+      "id": "CONV-0038",
+      "user": "Daniel Torres",
+      "model": "GPT-4",
+      "tokensUsed": 3241,
+      "status": "Failed",
+      "time": "18 min ago"
+    },
+    {
+      "id": "CONV-0037",
+      "user": "Sophie Williams",
+      "model": "Llama",
+      "tokensUsed": 741,
+      "status": "Completed",
+      "time": "25 min ago"
+    },
+    {
+      "id": "CONV-0036",
+      "user": "Karan Joshi",
+      "model": "Mistral",
+      "tokensUsed": 512,
+      "status": "Completed",
+      "time": "31 min ago"
+    },
+    {
+      "id": "CONV-0035",
+      "user": "Emily Chen",
+      "model": "Claude",
+      "tokensUsed": 2108,
+      "status": "Completed",
+      "time": "45 min ago"
+    },
+    {
+      "id": "CONV-0034",
+      "user": "Mohammed Al-Farsi",
+      "model": "GPT-4",
+      "tokensUsed": 1893,
+      "status": "Processing",
+      "time": "52 min ago"
+    },
+    {
+      "id": "CONV-0033",
+      "user": "Akansha Sharma",
+      "model": "Gemini",
+      "tokensUsed": 647,
+      "status": "Completed",
+      "time": "1 hr ago"
+    },
+    {
+      "id": "CONV-0032",
+      "user": "Rahul Mehta",
+      "model": "GPT-4",
+      "tokensUsed": 4012,
+      "status": "Completed",
+      "time": "1 hr ago"
+    },
+    {
+      "id": "CONV-0031",
+      "user": "Priya Kapoor",
+      "model": "Claude",
+      "tokensUsed": 1567,
+      "status": "Failed",
+      "time": "2 hr ago"
+    },
+    {
+      "id": "CONV-0030",
+      "user": "Daniel Torres",
+      "model": "Mistral",
+      "tokensUsed": 389,
+      "status": "Completed",
+      "time": "2 hr ago"
+    },
+    {
+      "id": "CONV-0029",
+      "user": "Sophie Williams",
+      "model": "GPT-4",
+      "tokensUsed": 2234,
+      "status": "Completed",
+      "time": "3 hr ago"
+    },
+    {
+      "id": "CONV-0028",
+      "user": "Emily Chen",
+      "model": "Llama",
+      "tokensUsed": 876,
+      "status": "Completed",
+      "time": "3 hr ago"
+    },
+    {
+      "id": "CONV-0027",
+      "user": "Karan Joshi",
+      "model": "Gemini",
+      "tokensUsed": 1102,
+      "status": "Processing",
+      "time": "4 hr ago"
+    },
+    {
+      "id": "CONV-0026",
+      "user": "Mohammed Al-Farsi",
+      "model": "Claude",
+      "tokensUsed": 2901,
+      "status": "Completed",
+      "time": "4 hr ago"
+    },
+    {
+      "id": "CONV-0025",
+      "user": "Akansha Sharma",
+      "model": "GPT-4",
+      "tokensUsed": 1744,
+      "status": "Completed",
+      "time": "5 hr ago"
+    }
+  ]
+}

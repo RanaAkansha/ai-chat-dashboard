@@ -1,0 +1,118 @@
+{
+  "stats": [
+    {
+      "id": "total_chats",
+      "title": "Total Chats",
+      "value": "48,293",
+      "icon": "MessageSquare",
+      "trend": "up",
+      "percentage": "12.4",
+      "color": "blue"
+    },
+    {
+      "id": "active_users",
+      "title": "Active Users",
+      "value": "3,841",
+      "icon": "Users",
+      "trend": "up",
+      "percentage": "8.2",
+      "color": "green"
+    },
+    {
+      "id": "tokens_used",
+      "title": "AI Tokens Used",
+      "value": "2.4M",
+      "icon": "Zap",
+      "trend": "up",
+      "percentage": "21.7",
+      "color": "yellow"
+    },
+    {
+      "id": "avg_response",
+      "title": "Avg Response Time",
+      "value": "1.32s",
+      "icon": "Clock",
+      "trend": "down",
+      "percentage": "5.1",
+      "color": "purple"
+    },
+    {
+      "id": "daily_requests",
+      "title": "Daily Requests",
+      "value": "14,720",
+      "icon": "Activity",
+      "trend": "up",
+      "percentage": "9.3",
+      "color": "blue"
+    },
+    {
+      "id": "success_rate",
+      "title": "Success Rate",
+      "value": "98.6%",
+      "icon": "CheckCircle",
+      "trend": "up",
+      "percentage": "0.4",
+      "color": "green"
+    }
+  ],
+  "chatActivity": [
+    { "day": "Mon", "chats": 1840, "tokens": 42000 },
+    { "day": "Tue", "chats": 2210, "tokens": 51000 },
+    { "day": "Wed", "chats": 1975, "tokens": 46000 },
+    { "day": "Thu", "chats": 2640, "tokens": 61000 },
+    { "day": "Fri", "chats": 3120, "tokens": 72000 },
+    { "day": "Sat", "chats": 1580, "tokens": 37000 },
+    { "day": "Sun", "chats": 1220, "tokens": 29000 }
+  ],
+  "modelUsage": [
+    { "name": "GPT-4", "value": 38, "color": "#2563EB" },
+    { "name": "Claude", "value": 27, "color": "#22C55E" },
+    { "name": "Gemini", "value": 18, "color": "#F59E0B" },
+    { "name": "Llama", "value": 11, "color": "#8B5CF6" },
+    { "name": "Mistral", "value": 6, "color": "#EF4444" }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "message": "GPT-4 token usage crossed 80% of monthly limit",
+      "time": "2 min ago",
+      "type": "warning",
+      "read": false
+    },
+    {
+      "id": 2,
+      "message": "125 new users joined in the last 24 hours",
+      "time": "15 min ago",
+      "type": "info",
+      "read": false
+    },
+    {
+      "id": 3,
+      "message": "Average response time improved by 5.1%",
+      "time": "1 hour ago",
+      "type": "success",
+      "read": false
+    },
+    {
+      "id": 4,
+      "message": "System backup completed successfully",
+      "time": "3 hours ago",
+      "type": "success",
+      "read": true
+    },
+    {
+      "id": 5,
+      "message": "Claude model rate limit reached — fallback activated",
+      "time": "5 hours ago",
+      "type": "warning",
+      "read": true
+    },
+    {
+      "id": 6,
+      "message": "New API version available: v2.4.1",
+      "time": "Yesterday",
+      "type": "info",
+      "read": true
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "activeUsers": [
+    {
+      "id": "u1",
+      "name": "Akansha Sharma",
+      "initials": "AS",
+      "chatsToday": 47,
+      "activityPercent": 94,
+      "color": "#2563EB"
+    },
+    {
+      "id": "u2",
+      "name": "Rahul Mehta",
+      "initials": "RM",
+      "chatsToday": 39,
+      "activityPercent": 78,
+      "color": "#22C55E"
+    },
+    {
+      "id": "u3",
+      "name": "Priya Kapoor",
+      "initials": "PK",
+      "chatsToday": 35,
+      "activityPercent": 70,
+      "color": "#F59E0B"
+    },
+    {
+      "id": "u4",
+      "name": "Daniel Torres",
+      "initials": "DT",
+      "chatsToday": 29,
+      "activityPercent": 58,
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "u5",
+      "name": "Sophie Williams",
+      "initials": "SW",
+      "chatsToday": 24,
+      "activityPercent": 48,
+      "color": "#EF4444"
+    },
+    {
+      "id": "u6",
+      "name": "Karan Joshi",
+      "initials": "KJ",
+      "chatsToday": 18,
+      "activityPercent": 36,
+      "color": "#06B6D4"
+    }
+  ],
+  "allUsers": [
+    {
+      "id": "u1",
+      "name": "Akansha Sharma",
+      "email": "akansha@example.com",
+      "role": "Admin",
+      "plan": "Enterprise",
+      "status": "Active",
+      "totalChats": 2847,
+      "tokensUsed": "184K",
+      "joined": "2024-01-15"
+    },
+    {
+      "id": "u2",
+      "name": "Rahul Mehta",
+      "email": "rahul@example.com",
+      "role": "Developer",
+      "plan": "Pro",
+      "status": "Active",
+      "totalChats": 1923,
+      "tokensUsed": "127K",
+      "joined": "2024-02-08"
+    },
+    {
+      "id": "u3",
+      "name": "Priya Kapoor",
+      "email": "priya@example.com",
+      "role": "Analyst",
+      "plan": "Pro",
+      "status": "Active",
+      "totalChats": 1645,
+      "tokensUsed": "108K",
+      "joined": "2024-02-20"
+    },
+    {
+      "id": "u4",
+      "name": "Daniel Torres",
+      "email": "daniel@example.com",
+      "role": "Developer",
+      "plan": "Pro",
+      "status": "Active",
+      "totalChats": 1382,
+      "tokensUsed": "91K",
+      "joined": "2024-03-01"
+    },
+    {
+      "id": "u5",
+      "name": "Sophie Williams",
+      "email": "sophie@example.com",
+      "role": "Viewer",
+      "plan": "Starter",
+      "status": "Active",
+      "totalChats": 987,
+      "tokensUsed": "65K",
+      "joined": "2024-03-14"
+    },
+    {
+      "id": "u6",
+      "name": "Karan Joshi",
+      "email": "karan@example.com",
+      "role": "Developer",
+      "plan": "Pro",
+      "status": "Inactive",
+      "totalChats": 743,
+      "tokensUsed": "49K",
+      "joined": "2024-04-05"
+    },
+    {
+      "id": "u7",
+      "name": "Emily Chen",
+      "email": "emily@example.com",
+      "role": "Analyst",
+      "plan": "Enterprise",
+      "status": "Active",
+      "totalChats": 2134,
+      "tokensUsed": "141K",
+      "joined": "2024-01-28"
+    },
+    {
+      "id": "u8",
+      "name": "Mohammed Al-Farsi",
+      "email": "mfarsi@example.com",
+      "role": "Developer",
+      "plan": "Starter",
+      "status": "Active",
+      "totalChats": 512,
+      "tokensUsed": "34K",
+      "joined": "2024-05-10"
+    }
+  ]
+}
