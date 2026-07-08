@@ -1,4 +1,4 @@
-# ChatAnalytics — AI Chat Analytics Dashboard
+# ChatAnalytics - AI Chat Analytics Dashboard
 
 A production-quality AI chatbot analytics dashboard built with **React (Vite)**, **Tailwind CSS**, **React Router**, **Recharts**, and **Lucide React**.
 
