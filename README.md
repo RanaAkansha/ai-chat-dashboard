@@ -2,8 +2,6 @@
 
 A production-quality AI chatbot analytics dashboard built with **React (Vite)**, **Tailwind CSS**, **React Router**, **Recharts**, and **Lucide React**.
 
-Built as a frontend internship assessment — the code is intentionally written to be **clean, readable, and beginner-friendly**.
-
 ---
 
 ## Features
@@ -89,34 +87,6 @@ npm run dev        # Start development server
 npm run build      # Build for production
 npm run preview    # Preview the production build locally
 ```
-
----
-
-## Key Learning Concepts
-
-| Concept | Where Used |
-|---------|-----------|
-| useState | Theme toggle, search, filter, sidebar state |
-| useEffect | Dark mode sync, click-outside detection |
-| useContext | Theme available to all components via useTheme() |
-| useRef | Notification panel click-outside |
-| props | Every component receives data through props |
-| .filter() | Search and status filtering in Conversations |
-| .map() | Rendering lists (nav links, cards, table rows) |
-| localStorage | Theme and settings persistence |
-| React Router | BrowserRouter, Routes, Route, NavLink |
-
----
-
-## Design System
-
-| Token | Light Mode | Dark Mode |
-|-------|-----------|-----------|
-| Background | #FAFAFA | #09090B |
-| Card | #FFFFFF | #18181B |
-| Border | #E5E7EB | #27272A |
-| Primary | #2563EB | #2563EB |
-| Text | #111827 | #F4F4F5 |
 
 ---
 
