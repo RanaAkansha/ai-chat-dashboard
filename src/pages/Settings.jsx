@@ -13,8 +13,15 @@ const DEFAULT_SETTINGS = {
 };
 
 const Settings = ({ isDark, toggleTheme }) => {
-  const saved = localStorage.getItem("userSettings");
-  const [settings, setSettings] = useState(saved ? JSON.parse(saved) : DEFAULT_SETTINGS);
+  const [settings, setSettings] = useState(() => {
+    try {
+      const saved = localStorage.getItem("userSettings");
+      return saved ? JSON.parse(saved) : DEFAULT_SETTINGS;
+    } catch {
+      // Fallback to defaults if localStorage contains malformed data
+      return DEFAULT_SETTINGS;
+    }
+  });
   const [isSaved, setIsSaved] = useState(false);
 
   const handleChange = (field, value) => {

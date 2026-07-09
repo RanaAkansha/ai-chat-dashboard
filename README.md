@@ -1,20 +1,18 @@
 # ChatAnalytics — AI Chat Analytics Dashboard
 
-A production-quality AI chatbot analytics dashboard built with **React (Vite)**, **Tailwind CSS**, **React Router**, **Recharts**, and **Lucide React**.
-
-Built as a frontend internship assessment — the code is intentionally written to be **clean, readable, and beginner-friendly**.
+A frontend analytics dashboard for monitoring AI chatbot performance. Built with **React (Vite)**, **Tailwind CSS**, **React Router**, **Recharts**, and **Lucide React**.
 
 ---
 
 ## Features
 
-- **Dashboard** — KPI stat cards, line chart, pie chart, recent conversations table, and top active users
-- **Conversations** — Full conversation list with search and status filter
-- **Users** — User management table with search, role badges, and summary stats
-- **Settings** — Profile, theme, notification, and AI configuration preferences (saved to localStorage)
-- **Dark / Light Mode** — Toggle with localStorage persistence across page refreshes
-- **Responsive Design** — Sidebar becomes a drawer on mobile; cards and charts adapt to screen size
-- **Notifications Panel** — Dropdown with unread badge count and type-based icons
+- **Dashboard** — KPI stat cards, line chart (chat activity), pie chart (model usage), recent conversations table, and top active users
+- **Conversations** — Full conversation list with live search and status filter (All / Completed / Processing / Failed)
+- **Users** — User management table with search, role badges, and summary counts
+- **Settings** — Profile, theme, notification, and AI configuration preferences saved to `localStorage`
+- **Dark / Light Mode** — Toggle with `localStorage` persistence across page refreshes
+- **Responsive Design** — Sidebar becomes a slide-in drawer on mobile; cards and charts adapt to screen size
+- **Notifications Panel** — Dropdown with unread badge count and type-based icons (warning, success, info)
 
 ---
 
@@ -22,12 +20,12 @@ Built as a frontend internship assessment — the code is intentionally written 
 
 | Tool | Purpose |
 |------|---------|
-| React (Vite) | UI framework + fast dev server |
+| React 19 (Vite) | UI framework and fast dev server |
 | Tailwind CSS v3 | Utility-first styling |
-| React Router DOM v6 | Client-side routing |
+| React Router DOM v7 | Client-side routing |
 | Recharts | Line chart and pie chart |
 | Lucide React | Icon library |
-| Local Storage | Theme and settings persistence |
+| localStorage | Theme and settings persistence |
 
 ---
 
@@ -35,30 +33,28 @@ Built as a frontend internship assessment — the code is intentionally written 
 
 ```
 src/
-├── assets/
 ├── components/
-│   ├── Sidebar/Sidebar.jsx
-│   ├── Navbar/Navbar.jsx
-│   ├── StatCard/StatCard.jsx
-│   ├── Charts/
-│   │   ├── ChatActivityChart/ChatActivityChart.jsx
-│   │   └── ModelUsageChart/ModelUsageChart.jsx
-│   ├── ConversationTable/ConversationTable.jsx
-│   ├── NotificationPanel/NotificationPanel.jsx
-│   ├── ActiveUsers/ActiveUsers.jsx
-│   ├── SearchBar/SearchBar.jsx
-│   └── ThemeToggle/ThemeToggle.jsx
-├── context/ThemeContext.jsx
+│   ├── ActiveUsers.jsx
+│   ├── ChatActivityChart.jsx
+│   ├── ConversationTable.jsx
+│   ├── ModelUsageChart.jsx
+│   ├── Navbar.jsx
+│   ├── NotificationPanel.jsx
+│   ├── SearchBar.jsx
+│   ├── Sidebar.jsx
+│   ├── StatCard.jsx
+│   └── ThemeToggle.jsx
 ├── data/
 │   ├── dashboard.json
-│   ├── users.json
-│   └── conversations.json
+│   ├── conversations.json
+│   └── users.json
 ├── pages/
 │   ├── Dashboard.jsx
 │   ├── Conversations.jsx
 │   ├── Users.jsx
 │   └── Settings.jsx
 ├── App.jsx
+├── index.css
 └── main.jsx
 ```
 
@@ -88,23 +84,23 @@ The app will be available at **http://localhost:5173**
 npm run dev        # Start development server
 npm run build      # Build for production
 npm run preview    # Preview the production build locally
+npm run lint       # Run the linter
 ```
 
 ---
 
-## Key Learning Concepts
+## Key Concepts Used
 
 | Concept | Where Used |
 |---------|-----------|
-| useState | Theme toggle, search, filter, sidebar state |
-| useEffect | Dark mode sync, click-outside detection |
-| useContext | Theme available to all components via useTheme() |
-| useRef | Notification panel click-outside |
-| props | Every component receives data through props |
-| .filter() | Search and status filtering in Conversations |
-| .map() | Rendering lists (nav links, cards, table rows) |
-| localStorage | Theme and settings persistence |
-| React Router | BrowserRouter, Routes, Route, NavLink |
+| `useState` | Theme toggle, search, filter, sidebar state, settings |
+| `useEffect` | Dark mode sync with `document.documentElement` |
+| `useRef` | Notification panel click-outside detection |
+| Props | Every component receives data through props |
+| `Array.filter()` | Search and status filtering in Conversations and Users |
+| `Array.map()` | Rendering nav links, stat cards, table rows |
+| `localStorage` | Theme and settings persistence between sessions |
+| React Router | `BrowserRouter`, `Routes`, `Route`, `NavLink` |
 
 ---
 
@@ -112,20 +108,19 @@ npm run preview    # Preview the production build locally
 
 | Token | Light Mode | Dark Mode |
 |-------|-----------|-----------|
-| Background | #FAFAFA | #09090B |
-| Card | #FFFFFF | #18181B |
-| Border | #E5E7EB | #27272A |
-| Primary | #2563EB | #2563EB |
-| Text | #111827 | #F4F4F5 |
+| Page background | `#FAFAFA` | `#09090B` |
+| Card background | `#FFFFFF` | `#18181B` |
+| Border | `#E5E7EB` | `#27272A` |
+| Primary | `#2563EB` | `#2563EB` |
+| Text | `#111827` | `#F4F4F5` |
 
 ---
 
 ## Future Improvements
 
 - [ ] Real API integration
-- [ ] Pagination for conversations table
+- [ ] Pagination for the conversations table
 - [ ] Date range picker for charts
-- [ ] CSV export functionality
+- [ ] CSV export for conversations and users
 - [ ] Unit tests with Vitest
-- [ ] Loading skeletons
-- [ ] Real-time WebSocket updates
+- [ ] Loading skeletons while data fetches

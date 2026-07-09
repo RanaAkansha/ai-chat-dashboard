@@ -51,7 +51,6 @@ const ChatActivityChart = ({ data }) => {
           wrapperStyle={{ fontSize: "12px", paddingTop: "8px" }}
         />
 
-        {/* "monotone" produces a smooth curve between data points */}
         <Line
           type="monotone"
           dataKey="chats"

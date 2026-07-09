@@ -24,7 +24,6 @@ const CustomTooltip = ({ active, payload }) => {
   );
 };
 
-// Recharts passes cx, cy, midAngle, innerRadius, outerRadius, percent automatically
 const renderCustomLabel = ({ cx, cy, midAngle, innerRadius, outerRadius, percent }) => {
   // Skip label on slices smaller than 5% — they're too cramped to read
   if (percent < 0.05) return null;
