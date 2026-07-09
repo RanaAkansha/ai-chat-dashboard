@@ -1,6 +1,8 @@
-# ChatAnalytics — AI Chat Analytics Dashboard
+# ChatAnalytics - AI Chat Analytics Dashboard
 
-A frontend analytics dashboard for monitoring AI chatbot performance. Built with **React (Vite)**, **Tailwind CSS**, **React Router**, **Recharts**, and **Lucide React**.
+A production-quality AI chatbot analytics dashboard built with **React (Vite)**, **Tailwind CSS**, **React Router**, **Recharts**, and **Lucide React**.
+
+Built as a frontend internship assessment — the code is intentionally written to be **clean, readable, and beginner-friendly**.
 
 ---
 
@@ -89,18 +91,19 @@ npm run lint       # Run the linter
 
 ---
 
-## Key Concepts Used
+## Key Learning Concepts
 
 | Concept | Where Used |
 |---------|-----------|
-| `useState` | Theme toggle, search, filter, sidebar state, settings |
-| `useEffect` | Dark mode sync with `document.documentElement` |
-| `useRef` | Notification panel click-outside detection |
-| Props | Every component receives data through props |
-| `Array.filter()` | Search and status filtering in Conversations and Users |
-| `Array.map()` | Rendering nav links, stat cards, table rows |
-| `localStorage` | Theme and settings persistence between sessions |
-| React Router | `BrowserRouter`, `Routes`, `Route`, `NavLink` |
+| useState | Theme toggle, search, filter, sidebar state |
+| useEffect | Dark mode sync, click-outside detection |
+| useContext | Theme available to all components via useTheme() |
+| useRef | Notification panel click-outside |
+| props | Every component receives data through props |
+| .filter() | Search and status filtering in Conversations |
+| .map() | Rendering lists (nav links, cards, table rows) |
+| localStorage | Theme and settings persistence |
+| React Router | BrowserRouter, Routes, Route, NavLink |
 
 ---
 
@@ -108,11 +111,11 @@ npm run lint       # Run the linter
 
 | Token | Light Mode | Dark Mode |
 |-------|-----------|-----------|
-| Page background | `#FAFAFA` | `#09090B` |
-| Card background | `#FFFFFF` | `#18181B` |
-| Border | `#E5E7EB` | `#27272A` |
-| Primary | `#2563EB` | `#2563EB` |
-| Text | `#111827` | `#F4F4F5` |
+| Background | #FAFAFA | #09090B |
+| Card | #FFFFFF | #18181B |
+| Border | #E5E7EB | #27272A |
+| Primary | #2563EB | #2563EB |
+| Text | #111827 | #F4F4F5 |
 
 ---
 
